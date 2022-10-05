@@ -2,7 +2,7 @@ _Voer een commit uit op jouw GitHub met de layout die je zojuist geïmplementeer
 
 _✔Voer in GitHub een commit message in, gebruik de naam van de layout die je zojuist geïmplementeerd hebt;<br>_
 _✔Verstuur de commit naar GitHub door te pushen;<br>_
-_...Beschrijf in de wiki hoe je het implementeren van deze layout hebt aangepakt. Beschrijf ook wat er heel goed ging en wat lastig was;<br>_
+_...Beschrijf in de wiki hoe je het implementeren van deze layout hebt aangepakt. Beschrijf ook wat goed ging en wat lastig was;<br>_
 _✔Neem in je wiki een direct linkje naar de betreffende layout op._
 
 
