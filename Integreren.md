@@ -1,10 +1,10 @@
-Voer een commit uit op jouw GitHub met de layout die je zojuist geïmplementeerd hebt. Op deze manier kan je altijd terug naar een versie waarvan je weet dat alles in orde was.
+_Voer een commit uit op jouw GitHub met de layout die je zojuist geïmplementeerd hebt. Op deze manier kan je altijd terug naar een versie waarvan je weet dat alles in orde was._
 
-Aanpak<br>
-Voer in GitHub een commit message in, gebruik de naam van de layout die je zojuist geïmplementeerd hebt;<br>
-Verstuur de commit naar GitHub door te pushen;<br>
-Beschrijf in de wiki hoe je het implementeren van deze layout hebt aangepakt (bijvoorbeeld: ik heb met grid-template-area…). Beschrijf ook wat er heel goed ging en wat lastig was;<br>
-Neem in je wiki een direct linkje naar de betreffende layout op.
+_Aanpak<br>_
+_Voer in GitHub een commit message in, gebruik de naam van de layout die je zojuist geïmplementeerd hebt;<br>_
+_Verstuur de commit naar GitHub door te pushen;<br>_
+_Beschrijf in de wiki hoe je het implementeren van deze layout hebt aangepakt (bijvoorbeeld: ik heb met grid-template-area…). Beschrijf ook wat er heel goed ging en wat lastig was;<br>_
+_Neem in je wiki een direct linkje naar de betreffende layout op._
 
 
 Basics:
